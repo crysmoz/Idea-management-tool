@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Idea Mangement tool")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+452e255a3b206c72b1fd0e34425a61ad615a93e5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8e28a597ea2fb80c6f578cb6cd3ec1128bf05e5d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Idea Mangement tool")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Idea Mangement tool")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

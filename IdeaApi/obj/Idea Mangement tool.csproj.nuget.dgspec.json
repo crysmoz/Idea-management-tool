@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\idea_tool\\Idea Mangement tool\\Idea Mangement tool.csproj": {}
+    "d:\\Idea-management-tool\\IdeaApi\\Idea Mangement tool.csproj": {}
   },
   "projects": {
-    "D:\\idea_tool\\Idea Mangement tool\\Idea Mangement tool.csproj": {
+    "d:\\Idea-management-tool\\IdeaApi\\Idea Mangement tool.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\idea_tool\\Idea Mangement tool\\Idea Mangement tool.csproj",
+        "projectUniqueName": "d:\\Idea-management-tool\\IdeaApi\\Idea Mangement tool.csproj",
         "projectName": "Idea Mangement tool",
-        "projectPath": "D:\\idea_tool\\Idea Mangement tool\\Idea Mangement tool.csproj",
+        "projectPath": "d:\\Idea-management-tool\\IdeaApi\\Idea Mangement tool.csproj",
         "packagesPath": "C:\\Users\\Aarav\\.nuget\\packages\\",
-        "outputPath": "D:\\idea_tool\\Idea Mangement tool\\obj\\",
+        "outputPath": "d:\\Idea-management-tool\\IdeaApi\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
